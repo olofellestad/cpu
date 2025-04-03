@@ -1,0 +1,1 @@
+cc src/as/*.c -o as -Ofast

@@ -1,16 +1,15 @@
-strlen.exit:
-	mov %0, %1
-	ret
-
 strlen:
 	mvi %1, $0
 strlen.L0:
 	peek %2, %0
-	je %2, strlen.exit
+	je %2, strlen.L1
 	mvi %2, $1
 	add %0, %0, %2
 	add %1, %1, %2
 	jmp strlen.L0
+strlen.L1:
+	mov %0, %1
+	ret
 
 puts:
 	off $1

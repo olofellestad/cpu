@@ -70,7 +70,7 @@ void cpu_run(struct cpu *cpu, struct exe *exe)
 #endif
 
 #ifdef VISUAL
-	visualize(cpu);
+		visualize(cpu);
 #endif
 	}
 
